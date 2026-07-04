@@ -13,12 +13,10 @@ export default function AboutPage() {
       <section className="page-hero">
         <div className="container">
           <h1 className="animate-fade-in-up">
-            About <span className="gradient-text">Avillion NexGen</span>
+            The <span className="gradient-text">Avillion</span> Journey
           </h1>
           <p className="animate-fade-in-up delay-1">
-            {/* Team will update this description */}
-            Discover who we are, what drives us, and how we&apos;re shaping the
-            future of technology.
+            Setting the benchmark for automotive protection and aesthetic excellence since 2019.
           </p>
         </div>
       </section>
@@ -31,25 +29,20 @@ export default function AboutPage() {
               className={`${styles["about-intro__content"]} animate-fade-in-up`}
             >
               <h2>
-                Our <span className="gradient-text">Story</span>
+                Our <span className="gradient-text">Heritage</span>
               </h2>
               <p>
-                {/* Team will update this content */}
-                Avillion NexGen was founded with a vision to bridge the gap
-                between innovative technology and real-world business needs.
+                Avillion was founded with a single-minded focus: to provide vehicle owners with the highest quality protective solutions available in the market. 
               </p>
               <p>
-                {/* Team will update this content */}
-                We believe in creating solutions that not only meet today&apos;s
-                demands but anticipate tomorrow&apos;s challenges.
+                We specialize in Suncontrol films and paint protection, blending advanced chemical engineering with artisan craftsmanship to ensure your vehicle stays protected and looks its absolute best.
               </p>
             </div>
 
             <div
               className={`${styles["about-intro__visual"]} animate-fade-in-up delay-2`}
             >
-              {/* Team will replace this with an actual image */}
-              💡
+              🏎️
             </div>
           </div>
         </div>
@@ -60,11 +53,10 @@ export default function AboutPage() {
         <div className="container">
           <div className={`${styles.values__header} animate-fade-in-up`}>
             <h2>
-              Our <span className="gradient-text">Core Values</span>
+              Driven by <span className="gradient-text">Precision</span>
             </h2>
             <p>
-              {/* Team will update this */}
-              The principles that guide everything we do.
+              The principles that guide our workshop every single day.
             </p>
           </div>
 
@@ -72,35 +64,30 @@ export default function AboutPage() {
             <div
               className={`glass-card ${styles["value-card"]} animate-fade-in-up delay-1`}
             >
-              <div className={styles["value-card__icon"]}>🎯</div>
-              <h3>Innovation</h3>
+              <div className={styles["value-card__icon"]}>🔬</div>
+              <h3>Technical Mastery</h3>
               <p>
-                {/* Team will update this content */}
-                Constantly pushing boundaries to deliver state-of-the-art
-                solutions.
+                We use only the latest, laboratory-tested films and coatings to ensure peak performance.
               </p>
             </div>
 
             <div
               className={`glass-card ${styles["value-card"]} animate-fade-in-up delay-2`}
             >
-              <div className={styles["value-card__icon"]}>🤝</div>
-              <h3>Integrity</h3>
+              <div className={styles["value-card__icon"]}>💎</div>
+              <h3>Quality Obsession</h3>
               <p>
-                {/* Team will update this content */}
-                Building trust through transparency, honesty, and reliable
-                service.
+                No detail is too small. We treat every car as if it were part of our own collection.
               </p>
             </div>
 
             <div
               className={`glass-card ${styles["value-card"]} animate-fade-in-up delay-3`}
             >
-              <div className={styles["value-card__icon"]}>⚡</div>
-              <h3>Excellence</h3>
+              <div className={styles["value-card__icon"]}>🛡️</div>
+              <h3>Customer Trust</h3>
               <p>
-                {/* Team will update this content */}
-                Striving for perfection in every project and every interaction.
+                Building long-term relationships through transparency and unconditional support.
               </p>
             </div>
           </div>
@@ -115,36 +102,36 @@ export default function AboutPage() {
               className={`glass-card ${styles["stat-item"]} animate-fade-in-up delay-1`}
             >
               <div className={`${styles["stat-item__number"]} gradient-text`}>
-                50+
+                1200+
               </div>
-              <div className={styles["stat-item__label"]}>Projects</div>
+              <div className={styles["stat-item__label"]}>Cars Protected</div>
             </div>
 
             <div
               className={`glass-card ${styles["stat-item"]} animate-fade-in-up delay-2`}
             >
               <div className={`${styles["stat-item__number"]} gradient-text`}>
-                30+
+                15+
               </div>
-              <div className={styles["stat-item__label"]}>Clients</div>
+              <div className={styles["stat-item__label"]}>Expert Detailers</div>
             </div>
 
             <div
               className={`glass-card ${styles["stat-item"]} animate-fade-in-up delay-3`}
             >
               <div className={`${styles["stat-item__number"]} gradient-text`}>
-                10+
+                5+
               </div>
-              <div className={styles["stat-item__label"]}>Team Members</div>
+              <div className={styles["stat-item__label"]}>Workshops</div>
             </div>
 
             <div
               className={`glass-card ${styles["stat-item"]} animate-fade-in-up delay-4`}
             >
               <div className={`${styles["stat-item__number"]} gradient-text`}>
-                3+
+                2019
               </div>
-              <div className={styles["stat-item__label"]}>Years</div>
+              <div className={styles["stat-item__label"]}>Established</div>
             </div>
           </div>
         </div>

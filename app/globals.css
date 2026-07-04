@@ -1,24 +1,24 @@
 /* ===== DESIGN TOKENS ===== */
 :root {
   /* Colors */
-  --color-bg-primary: #0a0b14;
-  --color-bg-secondary: #111225;
-  --color-bg-card: rgba(17, 18, 37, 0.7);
-  --color-bg-glass: rgba(255, 255, 255, 0.04);
+  --color-bg-primary: #000000;
+  --color-bg-secondary: #0b0b0b;
+  --color-bg-card: rgba(11, 11, 11, 0.7);
+  --color-bg-glass: rgba(255, 255, 255, 0.03);
   --color-border: rgba(255, 255, 255, 0.08);
-  --color-border-hover: rgba(255, 255, 255, 0.15);
+  --color-border-hover: rgba(255, 102, 0, 0.3);
 
-  --color-text-primary: #f0f0f5;
-  --color-text-secondary: #9494b8;
-  --color-text-muted: #5e5e80;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a0a0a0;
+  --color-text-muted: #666666;
 
-  --color-accent: #6c5ce7;
-  --color-accent-light: #a29bfe;
-  --color-accent-glow: rgba(108, 92, 231, 0.25);
+  --color-accent: #ff6600;
+  --color-accent-light: #ff8533;
+  --color-accent-glow: rgba(255, 102, 0, 0.25);
 
-  --color-gradient-start: #6c5ce7;
-  --color-gradient-mid: #a29bfe;
-  --color-gradient-end: #74b9ff;
+  --color-gradient-start: #ff6600;
+  --color-gradient-mid: #ff8533;
+  --color-gradient-end: #ffa366;
 
   /* Spacing */
   --space-xs: 0.25rem;
@@ -160,14 +160,14 @@ button {
   z-index: -1;
 }
 
-.bg-glow--purple {
+.bg-glow--orange {
   background: var(--color-accent);
   top: -200px;
   right: -200px;
 }
 
-.bg-glow--blue {
-  background: var(--color-gradient-end);
+.bg-glow--grey {
+  background: var(--color-text-muted);
   bottom: -200px;
   left: -200px;
 }
@@ -260,9 +260,9 @@ button {
 }
 
 .glass-card:hover {
-  border-color: var(--color-border-hover);
+  border-color: var(--color-accent);
   box-shadow: var(--shadow-glow);
-  transform: translateY(-2px);
+  transform: translateY(-4px);
 }
 
 /* ===== BUTTONS ===== */

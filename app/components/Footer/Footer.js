@@ -13,12 +13,11 @@ export default function Footer() {
             <div className={styles.footer__logo}>
               <span className={styles["footer__logo-icon"]}>A</span>
               <span>
-                Avillion<span className="gradient-text"> NexGen</span>
+                Avillion <span className="gradient-text">Automotive</span>
               </span>
             </div>
-            <p className={styles.footer__tagline}>
-              {/* Team will add the tagline here */}
-              Building the next generation of innovative digital solutions.
+            <p className={styles.footer__description}>
+              Premium car detailing and suncontrol solutions. Protecting your vehicle with the latest technology and artisan craftsmanship since 2019.
             </p>
           </div>
 
@@ -42,15 +41,10 @@ export default function Footer() {
           <div className={styles.footer__column}>
             <h4>Services</h4>
             <ul>
-              <li>
-                <a href="#">Web Development</a>
-              </li>
-              <li>
-                <a href="#">App Development</a>
-              </li>
-              <li>
-                <a href="#">UI/UX Design</a>
-              </li>
+              <li>Suncontrol Films</li>
+              <li>Ceramic Coating</li>
+              <li>Paint Protection Film</li>
+              <li>Interior Detailing</li>
             </ul>
           </div>
 
@@ -76,7 +70,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className={styles.footer__bottom}>
           <p className={styles.footer__copyright}>
-            &copy; {currentYear} Avillion NexGen. All rights reserved.
+            &copy; {currentYear} Avillion Automotive. All rights reserved.
           </p>
           <div className={styles.footer__socials}>
             <a

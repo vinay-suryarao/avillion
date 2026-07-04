@@ -13,12 +13,10 @@ export default function ContactPage() {
       <section className="page-hero">
         <div className="container">
           <h1 className="animate-fade-in-up">
-            Get In <span className="gradient-text">Touch</span>
+            Visit Our <span className="gradient-text">Workshop</span>
           </h1>
           <p className="animate-fade-in-up delay-1">
-            {/* Team will update this description */}
-            Have a project in mind? We&apos;d love to hear from you. Reach out
-            and let&apos;s build something amazing together.
+            Book your slot for a premium detailing session or suncontrol film installation.
           </p>
         </div>
       </section>
@@ -32,46 +30,58 @@ export default function ContactPage() {
               className={`${styles["contact-info"]} animate-fade-in-up delay-1`}
             >
               <h2>
-                Let&apos;s <span className="gradient-text">Connect</span>
+                Get In <span className="gradient-text">Touch</span>
               </h2>
               <p>
-                {/* Team will update this content */}
-                We&apos;re here to help you bring your ideas to life. Drop us a
-                message and our team will get back to you shortly.
+                Choose the fastest way to connect with Avillion. Tap the details below or fill out the form.
               </p>
 
-              {/* Contact Details */}
-              <div
-                className={`glass-card ${styles["contact-detail"]}`}
-              >
-                <div className={styles["contact-detail__icon"]}>📧</div>
-                <div>
-                  <h4>Email</h4>
-                  <a href="mailto:info@avillionnexgen.com">
-                    info@avillionnexgen.com
-                  </a>
+              {/* Contact Details Grid */}
+              <div className={styles['contact-info__grid']}>
+                <div
+                  className={`glass-card ${styles["contact-detail"]}`}
+                >
+                  <div className={styles["contact-detail__icon"]}>📱</div>
+                  <div>
+                    <h4>WhatsApp</h4>
+                    <a href="https://wa.me/919004252175" target="_blank" rel="noopener noreferrer">
+                      9004252175
+                    </a>
+                  </div>
                 </div>
-              </div>
 
-              <div
-                className={`glass-card ${styles["contact-detail"]}`}
-              >
-                <div className={styles["contact-detail__icon"]}>📞</div>
-                <div>
-                  <h4>Phone</h4>
-                  {/* Team will update phone number */}
-                  <a href="tel:+910000000000">+91 00000 00000</a>
+                <div
+                  className={`glass-card ${styles["contact-detail"]}`}
+                >
+                  <div className={styles["contact-detail__icon"]}>📸</div>
+                  <div>
+                    <h4>Instagram</h4>
+                    <a href="https://instagram.com/avillion.detailing" target="_blank" rel="noopener noreferrer">
+                      @avillion.detailing
+                    </a>
+                  </div>
                 </div>
-              </div>
 
-              <div
-                className={`glass-card ${styles["contact-detail"]}`}
-              >
-                <div className={styles["contact-detail__icon"]}>📍</div>
-                <div>
-                  <h4>Office</h4>
-                  {/* Team will update address */}
-                  <p>Location, City, India</p>
+                <div
+                  className={`glass-card ${styles["contact-detail"]}`}
+                >
+                  <div className={styles["contact-detail__icon"]}>📧</div>
+                  <div>
+                    <h4>Email</h4>
+                    <a href="mailto:contact@avilliondetailing.com">
+                      contact@...
+                    </a>
+                  </div>
+                </div>
+
+                <div
+                  className={`glass-card ${styles["contact-detail"]}`}
+                >
+                  <div className={styles["contact-detail__icon"]}>📞</div>
+                  <div>
+                    <h4>Phone</h4>
+                    <a href="tel:9004252175">9004252175</a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -101,25 +111,27 @@ export default function ContactPage() {
                 </div>
 
                 <div className={styles["form-group"]}>
-                  <label htmlFor="contact-subject">Subject</label>
+                  <label htmlFor="contact-vehicle">Vehicle Model</label>
                   <input
                     type="text"
-                    id="contact-subject"
-                    placeholder="What is this about?"
+                    id="contact-vehicle"
+                    placeholder="e.g. BMW M4"
                   />
                 </div>
 
                 <div className={styles["form-group"]}>
-                  <label htmlFor="contact-message">Message</label>
-                  <textarea
-                    id="contact-message"
-                    placeholder="Tell us about your project..."
-                  ></textarea>
+                  <label htmlFor="contact-service">Service Required</label>
+                  <select id="contact-service" style={{background: 'var(--color-bg-secondary)', border: '1px solid var(--color-border)', padding: '0.8rem', borderRadius: 'var(--radius-md)', color: 'white'}}>
+                    <option>Suncontrol Films</option>
+                    <option>Ceramic Coating</option>
+                    <option>PPF Installation</option>
+                    <option>Interior Detailing</option>
+                  </select>
                 </div>
 
                 <div className={styles["form-submit"]}>
                   <button type="submit" className="btn btn-primary">
-                    Send Message →
+                    Book Consultation →
                   </button>
                 </div>
               </form>
@@ -134,8 +146,9 @@ export default function ContactPage() {
           <div
             className={`${styles["map-placeholder"]} animate-fade-in-up delay-3`}
           >
-            {/* Team will embed Google Maps iframe or similar here */}
-            📍 Map will be embedded here
+            <h4>Location</h4>
+            <p>K 218 ansha industries sakhivihar road sakhinaka, Mumbai</p>
+            <button className="btn btn-outline" style={{marginTop: '1rem'}}>Open In Maps</button>
           </div>
         </div>
       </section>

@@ -9,7 +9,7 @@
   align-items: center;
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  background: rgba(10, 11, 20, 0.75);
+  background: rgba(0, 0, 0, 0.75);
   border-bottom: 1px solid var(--color-border);
   transition: background var(--transition-base),
     box-shadow var(--transition-base);
@@ -60,6 +60,12 @@
   display: flex;
   align-items: center;
   gap: var(--space-xs);
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
 }
 
 .header__link {
@@ -129,7 +135,7 @@
     flex-direction: column;
     padding: var(--space-lg);
     gap: var(--space-xs);
-    background: rgba(10, 11, 20, 0.95);
+    background: rgba(0, 0, 0, 0.95);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--color-border);

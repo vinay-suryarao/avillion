@@ -22,7 +22,7 @@ export default function Header() {
         <Link href="/" className={styles.header__logo}>
           <span className={styles["header__logo-icon"]}>A</span>
           <span>
-            Avillion<span className="gradient-text"> NexGen</span>
+            Avillion <span className="gradient-text">Automotive</span>
           </span>
         </Link>
 
@@ -46,16 +46,23 @@ export default function Header() {
           ))}
         </nav>
 
-        {/* Mobile Menu Toggle */}
-        <button
-          className={styles["header__menu-toggle"]}
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle navigation menu"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+        {/* CTA */}
+        <div className={styles.header__actions}>
+          <Link href="/contact" className="btn btn-primary" style={{padding: 'var(--space-xs) var(--space-lg)', fontSize: '0.85rem'}}>
+            Book Now
+          </Link>
+          
+          {/* Mobile Menu Toggle */}
+          <button
+            className={styles["header__menu-toggle"]}
+            onClick={() => setMenuOpen(!menuOpen)}
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </div>
     </header>
   );

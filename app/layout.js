@@ -10,10 +10,10 @@ const outfit = Outfit({
 });
 
 export const metadata = {
-  title: "Avillion NexGen | Next Generation Digital Solutions",
+  title: "Avillion Automotive | Premium Car Detailing & Suncontrol",
   description:
-    "Avillion NexGen delivers cutting-edge web development, app development, and digital solutions to elevate your business to the next level.",
-  keywords: "Avillion NexGen, web development, app development, digital solutions, technology",
+    "Avillion Automotive specializing in premium suncontrol films, ceramic coating, and advanced paint protection systems for luxury vehicles.",
+  keywords: "Avillion Automotive, car detailing, suncontrol films, ceramic coating, PPF, Mumbai detailing",
 };
 
 export default function RootLayout({ children }) {
@@ -22,8 +22,8 @@ export default function RootLayout({ children }) {
       <body>
         {/* Background Effects */}
         <div className="bg-grid" aria-hidden="true"></div>
-        <div className="bg-glow bg-glow--purple" aria-hidden="true"></div>
-        <div className="bg-glow bg-glow--blue" aria-hidden="true"></div>
+        <div className="bg-glow bg-glow--orange" aria-hidden="true"></div>
+        <div className="bg-glow bg-glow--grey" aria-hidden="true"></div>
 
         <Header />
         <main>{children}</main>
