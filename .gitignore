@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+avilian-nexgen-app-flow.md
+avilian-nexgen-implementation-plan.md
+avilian-nexgen-simple-website-prd.md
+avilian-nexgen-simple-website-trd.md
+avilian-nexgen-uiux-design-brief.md
+*.md

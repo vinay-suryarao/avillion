@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import styles from "./Header.module.css";
 
 const navLinks = [
@@ -14,24 +14,54 @@ const navLinks = [
 export default function Header() {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 10);
+    };
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  // Close menu on route change
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [pathname]);
+
+  // Prevent body scroll when mobile menu is open
+  useEffect(() => {
+    if (menuOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [menuOpen]);
 
   return (
-    <header className={styles.header}>
+    <header
+      className={`${styles.header} ${scrolled ? styles["header--scrolled"] : ""}`}
+    >
       <div className={`container ${styles.header__inner}`}>
         {/* Logo */}
-        <Link href="/" className={styles.header__logo}>
-          <span className={styles["header__logo-icon"]}>A</span>
-          <span>
-            Avillion <span className="gradient-text">Automotive</span>
+        <Link href="/" className={styles.header__logo} aria-label="Avilian Nexgen — Home">
+          <img
+            src="/favicon.svg"
+            alt="Avilian Nexgen"
+            className={styles["header__logo-icon"]}
+            width={36}
+            height={36}
+          />
+          <span className={styles["header__logo-text"]}>
+            Avilian <span className={styles["header__logo-accent"]}>Nexgen</span>
           </span>
         </Link>
 
-        {/* Navigation */}
-        <nav
-          className={`${styles.header__nav} ${
-            menuOpen ? styles["header__nav--open"] : ""
-          }`}
-        >
+        {/* Desktop Navigation */}
+        <nav className={styles.header__nav} aria-label="Main navigation">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -39,31 +69,48 @@ export default function Header() {
               className={`${styles.header__link} ${
                 pathname === link.href ? styles["header__link--active"] : ""
               }`}
-              onClick={() => setMenuOpen(false)}
             >
               {link.label}
             </Link>
           ))}
         </nav>
 
-        {/* CTA */}
-        <div className={styles.header__actions}>
-          <Link href="/contact" className="btn btn-primary" style={{padding: 'var(--space-xs) var(--space-lg)', fontSize: '0.85rem'}}>
-            Book Now
-          </Link>
-          
-          {/* Mobile Menu Toggle */}
-          <button
-            className={styles["header__menu-toggle"]}
-            onClick={() => setMenuOpen(!menuOpen)}
-            aria-label="Toggle navigation menu"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-        </div>
+        {/* Mobile Menu Toggle */}
+        <button
+          className={`${styles["header__menu-toggle"]} ${
+            menuOpen ? styles["header__menu-toggle--open"] : ""
+          }`}
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle navigation menu"
+          aria-expanded={menuOpen}
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
+
+      {/* Mobile Menu Overlay */}
+      {menuOpen && (
+        <div className={styles["header__mobile-menu"]}>
+          <nav aria-label="Mobile navigation">
+            {navLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className={`${styles["header__mobile-link"]} ${
+                  pathname === link.href
+                    ? styles["header__mobile-link--active"]
+                    : ""
+                }`}
+                onClick={() => setMenuOpen(false)}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+        </div>
+      )}
     </header>
   );
 }

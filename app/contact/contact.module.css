@@ -1,173 +1,200 @@
-.contact-section {
-  padding: var(--space-4xl) 0;
+/* ===== CONTACT INFO SECTION ===== */
+.contactInfo {
+  padding: var(--space-section) 0;
 }
 
-.contact-grid {
+.contactInfo__cards {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-3xl);
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xl);
+  max-width: 800px;
+  margin: 0 auto;
 }
 
-/* Info Column */
-.contact-info {
+.contactInfo__card {
   display: flex;
   flex-direction: column;
-  gap: var(--space-xl);
-}
-
-.contact-info__grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
   gap: var(--space-md);
+  padding: var(--space-2xl);
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+  align-items: center;
 }
 
-.contact-info h2 {
-  font-size: clamp(1.8rem, 4vw, 2.5rem);
-  font-weight: 700;
-  letter-spacing: -0.02em;
+.contactInfo__card h3 {
+  font-size: 1.25rem;
 }
 
-.contact-info > p {
-  color: var(--color-text-secondary);
-  line-height: 1.8;
+.contactInfo__card p {
+  font-size: 0.9375rem;
 }
 
-.contact-detail {
-  padding: var(--space-lg);
-  display: flex;
-  align-items: flex-start;
-  gap: var(--space-md);
-}
-
-.contact-detail__icon {
-  width: 44px;
-  height: 44px;
-  min-width: 44px;
-  border-radius: var(--radius-md);
-  background: linear-gradient(
-    135deg,
-    var(--color-accent-glow),
-    rgba(255, 102, 0, 0.1)
-  );
+.contactInfo__card-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(245, 114, 10, 0.06);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.2rem;
 }
 
-.contact-detail h4 {
-  font-size: 0.95rem;
+.contactInfo__card-action {
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
   font-weight: 600;
-  margin-bottom: var(--space-xs);
-}
-
-.contact-detail p,
-.contact-detail a {
-  font-size: 0.9rem;
-  color: var(--color-text-secondary);
-  line-height: 1.6;
+  color: var(--color-accent);
+  margin-top: auto;
+  padding-top: var(--space-sm);
   transition: color var(--transition-fast);
 }
 
-.contact-detail a:hover {
-  color: var(--color-accent-light);
+.contactInfo__card:hover .contactInfo__card-action {
+  color: var(--color-primary-orange-dark);
 }
 
-/* Form Column */
-.contact-form-card {
-  padding: var(--space-2xl);
+/* ===== SOCIAL SECTION ===== */
+.social {
+  padding: var(--space-section) 0;
 }
 
-.contact-form {
+.social__content {
+  text-align: center;
   display: flex;
   flex-direction: column;
-  gap: var(--space-lg);
+  align-items: center;
+  gap: var(--space-md);
 }
 
-.form-group {
+.social__content h2 {
+  margin-bottom: var(--space-md);
+}
+
+.social__icons {
+  display: flex;
+  gap: var(--space-xl);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.social__icon-link {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: var(--space-sm);
-}
-
-.form-group label {
-  font-size: 0.85rem;
-  font-weight: 500;
+  padding: var(--space-lg) var(--space-xl);
+  border-radius: var(--radius-card);
   color: var(--color-text-secondary);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  transition: all var(--transition-base);
+  text-decoration: none;
+  min-width: 100px;
 }
 
-.form-group input,
-.form-group textarea {
-  padding: var(--space-md);
-  background: var(--color-bg-glass);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  color: var(--color-text-primary);
-  font-family: inherit;
-  font-size: 0.95rem;
-  outline: none;
-  transition: border-color var(--transition-fast),
-    box-shadow var(--transition-fast);
+.social__icon-link span {
+  font-family: var(--font-heading);
+  font-size: var(--text-small);
+  font-weight: 500;
 }
 
-.form-group input::placeholder,
-.form-group textarea::placeholder {
-  color: var(--color-text-muted);
+.social__icon-link:hover {
+  color: var(--color-accent);
+  background-color: rgba(245, 114, 10, 0.04);
+  transform: translateY(-2px);
 }
 
-.form-group input:focus,
-.form-group textarea:focus {
-  border-color: var(--color-accent);
-  box-shadow: 0 0 0 3px var(--color-accent-glow);
+/* ===== WORKSHOPS SECTION ===== */
+.workshops {
+  padding: var(--space-section) 0;
 }
 
-.form-group textarea {
-  resize: vertical;
-  min-height: 130px;
+.workshops__header {
+  text-align: center;
+  max-width: 480px;
+  margin: 0 auto var(--space-3xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
 }
 
-.form-row {
+.workshops__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.workshops__block {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: var(--space-lg);
+  gap: var(--space-2xl);
+  align-items: start;
+  padding: var(--space-2xl);
+  background: var(--color-white);
+  border: 1px solid var(--color-border-grey);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
 }
 
-.form-submit {
-  margin-top: var(--space-sm);
+/* Alternate layout for visual variety */
+.workshops__block:nth-child(even) {
+  direction: rtl;
 }
 
-.form-submit .btn {
-  width: 100%;
-  padding: var(--space-md) var(--space-xl);
-  font-size: 1rem;
+.workshops__block:nth-child(even) > * {
+  direction: ltr;
 }
 
-/* Map Section */
-.map-section {
-  padding: 0 0 var(--space-4xl);
-}
-
-.map-placeholder {
-  height: 300px;
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--color-border);
-  background: var(--color-bg-glass);
+.workshops__block-info {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-text-muted);
-  font-size: 0.9rem;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding-top: var(--space-sm);
 }
 
-/* Responsive */
+.workshops__block-info h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.workshops__block-address {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.workshops__block-info .btn {
+  align-self: flex-start;
+}
+
+.workshops__block-map {
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--color-light-grey);
+  min-height: 280px;
+}
+
+.workshops__block-map iframe {
+  display: block;
+  width: 100%;
+}
+
+/* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
-  .contact-grid {
+  .contactInfo__cards {
     grid-template-columns: 1fr;
   }
 
-  .form-row {
+  .workshops__block {
     grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  /* Disable alternating direction on mobile */
+  .workshops__block:nth-child(even) {
+    direction: ltr;
+  }
+
+  .workshops__block-map {
+    min-height: 220px;
   }
 }

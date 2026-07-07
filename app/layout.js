@@ -1,30 +1,53 @@
-import { Outfit } from "next/font/google";
+import { Montserrat, Inter } from "next/font/google";
 import "./globals.css";
 import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
 
-const outfit = Outfit({
-  variable: "--font-outfit",
+const montserrat = Montserrat({
+  variable: "--font-heading",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
+});
+
+const inter = Inter({
+  variable: "--font-body",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  display: "swap",
 });
 
 export const metadata = {
-  title: "Avillion Automotive | Premium Car Detailing & Suncontrol",
+  title: "Avilian Nexgen Pvt Ltd — Home",
   description:
-    "Avillion Automotive specializing in premium suncontrol films, ceramic coating, and advanced paint protection systems for luxury vehicles.",
-  keywords: "Avillion Automotive, car detailing, suncontrol films, ceramic coating, PPF, Mumbai detailing",
+    "Avilian Nexgen Pvt Ltd — the parent company behind DuraPoint, DuraShield (PPF), and DuraCool (window film & sun protection). Trusted brands in automotive care and protection.",
+  keywords:
+    "Avilian Nexgen, DuraPoint, DuraShield, DuraCool, automotive protection, PPF, window film, sun protection",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+  },
+  manifest: "/site.webmanifest",
+  openGraph: {
+    title: "Avilian Nexgen Pvt Ltd",
+    description:
+      "The corporate face of Avilian Nexgen — showcasing DuraPoint, DuraShield, and DuraCool.",
+    type: "website",
+    locale: "en_IN",
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={outfit.variable} data-scroll-behavior="smooth">
+    <html
+      lang="en"
+      className={`${montserrat.variable} ${inter.variable}`}
+    >
       <body>
-        {/* Background Effects */}
-        <div className="bg-grid" aria-hidden="true"></div>
-        <div className="bg-glow bg-glow--orange" aria-hidden="true"></div>
-        <div className="bg-glow bg-glow--grey" aria-hidden="true"></div>
-
         <Header />
         <main>{children}</main>
         <Footer />
