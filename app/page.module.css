@@ -369,8 +369,13 @@
     justify-content: center;
   }
 
+  .hero__visual {
+    height: 260px; /* Forces camera to scale down the car to fit horizontally */
+    transform: translateY(2rem); /* Shift the car a little below on mobile */
+  }
+
   .hero__visual-container {
-    max-width: 340px;
+    max-width: 100%; /* Allow it to span full width instead of 340px */
   }
 
   .hero__scroll {

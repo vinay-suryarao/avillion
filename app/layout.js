@@ -23,14 +23,6 @@ export const metadata = {
     "Avilian Nexgen Pvt Ltd — the parent company behind DuraPoint, DuraShield (PPF), and DuraCool (window film & sun protection). Trusted brands in automotive care and protection.",
   keywords:
     "Avilian Nexgen, DuraPoint, DuraShield, DuraCool, automotive protection, PPF, window film, sun protection",
-  icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      { url: "/favicon.svg", type: "image/svg+xml" },
-      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
-    ],
-    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
-  },
   manifest: "/site.webmanifest",
   openGraph: {
     title: "Avilian Nexgen Pvt Ltd",
