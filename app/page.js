@@ -1,23 +1,12 @@
 import Link from "next/link";
 import styles from "./page.module.css";
+import HeroCanvas from "./components/HeroCanvas/HeroCanvas";
 
 export default function HomePage() {
   return (
     <>
       {/* ===== HERO SECTION ===== */}
       <section className={styles.hero}>
-        {/* Decorative background elements */}
-        <div className={styles.hero__bg} aria-hidden="true">
-          <div className={styles["hero__bg-grid"]}></div>
-          <div className={styles["hero__bg-glow"]}></div>
-          <div className={styles["hero__bg-glow2"]}></div>
-          <div className={styles["hero__bg-lines"]}>
-            <div className={styles["hero__bg-line"]}></div>
-            <div className={styles["hero__bg-line"]}></div>
-            <div className={styles["hero__bg-line"]}></div>
-          </div>
-        </div>
-
         <div className={`container ${styles.hero__content}`}>
           <div className={styles.hero__text}>
             <div className={`${styles.hero__badge} animate-fade-in-up`}>
@@ -32,7 +21,6 @@ export default function HomePage() {
 
             <p className={`${styles.hero__subtitle} animate-fade-in-up delay-2`}>
               Building trusted brands in automotive care and protection.
-              The corporate home of DuraPoint, DuraShield, and DuraCool.
             </p>
 
             <div className={`${styles.hero__actions} animate-fade-in-up delay-3`}>
@@ -45,37 +33,10 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Animated 3D-like visual */}
+          {/* Interactive 3D Model Centerpiece */}
           <div className={`${styles.hero__visual} animate-fade-in delay-2`} aria-hidden="true">
             <div className={styles["hero__visual-container"]}>
-              {/* Shield/protection themed animated graphic */}
-              <div className={styles["hero__shield"]}>
-                <div className={styles["hero__shield-ring"]}></div>
-                <div className={styles["hero__shield-ring"]}></div>
-                <div className={styles["hero__shield-ring"]}></div>
-                <div className={styles["hero__shield-core"]}>
-                  <img
-                    src="/favicon.svg"
-                    alt=""
-                    width={72}
-                    height={72}
-                    className={styles["hero__shield-logo"]}
-                  />
-                </div>
-              </div>
-              {/* Floating brand cards */}
-              <div className={`${styles["hero__float-card"]} ${styles["hero__float-card--1"]}`}>
-                <span className={styles["hero__float-card-icon"]}>🛡️</span>
-                <span>DuraShield</span>
-              </div>
-              <div className={`${styles["hero__float-card"]} ${styles["hero__float-card--2"]}`}>
-                <span className={styles["hero__float-card-icon"]}>❄️</span>
-                <span>DuraCool</span>
-              </div>
-              <div className={`${styles["hero__float-card"]} ${styles["hero__float-card--3"]}`}>
-                <span className={styles["hero__float-card-icon"]}>🔧</span>
-                <span>DuraPoint</span>
-              </div>
+              <HeroCanvas />
             </div>
           </div>
         </div>

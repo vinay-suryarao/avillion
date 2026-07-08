@@ -1,0 +1,153 @@
+.canvasWrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0; /* Place it behind the text */
+  pointer-events: auto; /* Allow mouse interaction */
+}
+
+.canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.loaderFallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.loaderSpinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(245, 114, 10, 0.2);
+  border-top-color: #F5720A;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ===== PROTECTED BADGE ===== */
+.protectedBadge {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(245, 114, 10, 0.2);
+  padding: 0.5rem 1rem;
+  border-radius: 100px;
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-black);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.protectedBadge::before {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+}
+
+/* ===== 3D ANNOTATIONS ===== */
+.annotation {
+  position: relative;
+  /* Centering logic is now handled directly by the absolute children */
+  pointer-events: none; /* Let clicks pass through to the car */
+}
+
+.annotationLine {
+  position: absolute;
+  bottom: 0; 
+  left: 0; 
+  width: 2px;
+  height: 0;
+  background-color: var(--color-accent);
+  transition: height 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  pointer-events: none;
+  z-index: 1;
+  transform: translateX(-50%);
+}
+
+.annotationLine.open {
+  height: 60px;
+}
+
+/* Reduced motion for the line drawing */
+@media (prefers-reduced-motion: reduce) {
+  .annotationLine {
+    transition: opacity 0.3s ease;
+    height: 60px;
+    opacity: 0;
+  }
+  .annotationLine.open {
+    opacity: 1;
+  }
+}
+
+.annotationLabel {
+  position: absolute;
+  bottom: 64px; /* 60px line + 4px gap */
+  left: 0; 
+  transform: translateX(-50%) translateY(10px);
+  background: transparent;
+  border: none;
+  padding: 0.25rem 0;
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--color-black);
+  white-space: nowrap;
+  text-shadow: 0 2px 10px rgba(255,255,255,0.8), 0 0 4px rgba(255,255,255,1);
+  opacity: 0;
+  pointer-events: auto; /* Enable clicking */
+  transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  z-index: 3;
+}
+
+.annotationLink {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+  position: relative;
+  padding-bottom: 2px;
+}
+
+.annotationLink:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.annotationLabel.open {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Reduced motion for the label sliding */
+@media (prefers-reduced-motion: reduce) {
+  .annotationLabel {
+    transition: opacity 0.3s ease;
+    transform: translateX(-50%) translateY(0);
+  }
+}

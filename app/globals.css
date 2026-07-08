@@ -268,7 +268,7 @@ button {
 
 .btn-primary {
   background-color: var(--color-accent);
-  color: var(--color-white);
+  color: var(--color-black); /* WCAG AA Compliance */
   border: none;
   box-shadow: var(--shadow-button);
 }

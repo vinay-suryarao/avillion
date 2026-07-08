@@ -95,9 +95,14 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className={styles.footer__bottom}>
-          <p className={styles.footer__copyright}>
-            &copy; {currentYear} Avilian Nexgen Pvt Ltd. All rights reserved.
-          </p>
+          <div className={styles.footer__copyrightInfo}>
+            <p className={styles.footer__copyright}>
+              &copy; {currentYear} Avilian Nexgen Pvt Ltd. All rights reserved.
+            </p>
+            <p className={styles.footer__attribution} style={{ fontSize: '0.75rem', opacity: 0.7, marginTop: '0.25rem' }}>
+              3D car model by Ignition Labs, licensed under CC-BY 3.0, via Poly Pizza.
+            </p>
+          </div>
 
           {/* Social Icons */}
           <div className={styles.footer__socials}>
