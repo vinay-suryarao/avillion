@@ -36,7 +36,7 @@ export default function HeroCanvas() {
 
       {/* Orbiting brand pills */}
       <div className={`${styles.orbitPath} ${styles.orbitPath1}`}>
-        <div className={styles.brandPill}>
+        <a href="https://durashield-tau.vercel.app/" target="_blank" rel="noopener noreferrer" className={styles.brandPill} style={{ textDecoration: 'none', color: 'inherit' }}>
           <Image
             src="/durashield.png"
             alt="DuraShield"
@@ -45,11 +45,11 @@ export default function HeroCanvas() {
             className={styles.brandIcon}
           />
           <span>DuraShield</span>
-        </div>
+        </a>
       </div>
 
       <div className={`${styles.orbitPath} ${styles.orbitPath2}`}>
-        <div className={styles.brandPill}>
+        <a href="https://www.duracool.in/" target="_blank" rel="noopener noreferrer" className={styles.brandPill} style={{ textDecoration: 'none', color: 'inherit' }}>
           <Image
             src="/duracool.png"
             alt="DuraCool"
@@ -58,7 +58,7 @@ export default function HeroCanvas() {
             className={styles.brandIcon}
           />
           <span>DuraCool</span>
-        </div>
+        </a>
       </div>
 
       <div className={`${styles.orbitPath} ${styles.orbitPath3}`}>

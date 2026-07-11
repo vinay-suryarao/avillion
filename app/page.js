@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import styles from "./page.module.css";
 import HeroCanvas from "./components/HeroCanvas/HeroCanvas";
 import Typewriter from "./components/Typewriter/Typewriter";
@@ -75,11 +76,24 @@ export default function HomePage() {
             {/* DuraShield Card */}
             <div className={`card card--accent ${styles.durapoint__card} animate-fade-in-up delay-1`}>
               <div className={styles["durapoint__card-icon"]}>
-                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                  <rect width="48" height="48" rx="12" fill="rgba(245, 114, 10, 0.08)" />
-                  <path d="M24 8L34 14V24C34 30.627 29.627 36.373 24 38C18.373 36.373 14 30.627 14 24V14L24 8Z" stroke="#F5720A" strokeWidth="2" strokeLinejoin="round" fill="rgba(245, 114, 10, 0.1)" />
-                  <path d="M20 24L23 27L28 21" stroke="#F5720A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
+                <div style={{
+                  backgroundColor: '#000000',
+                  borderRadius: '16px',
+                  width: '72px',
+                  height: '72px',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  overflow: 'hidden'
+                }}>
+                  <Image
+                    src="/durashield.png"
+                    alt="DuraShield"
+                    width={72}
+                    height={72}
+                    style={{ objectFit: 'contain', transform: 'scale(1.5)' }}
+                  />
+                </div>
               </div>
               <h3>DuraShield</h3>
               <p className={styles["durapoint__card-label"]}>Paint Protection Film (PPF)</p>
@@ -101,18 +115,24 @@ export default function HomePage() {
             {/* DuraCool Card */}
             <div className={`card card--accent ${styles.durapoint__card} animate-fade-in-up delay-2`}>
               <div className={styles["durapoint__card-icon"]}>
-                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                  <rect width="48" height="48" rx="12" fill="rgba(245, 114, 10, 0.08)" />
-                  <circle cx="24" cy="24" r="10" stroke="#F5720A" strokeWidth="2" fill="rgba(245, 114, 10, 0.1)" />
-                  <path d="M24 14V18" stroke="#F5720A" strokeWidth="2" strokeLinecap="round" />
-                  <path d="M24 30V34" stroke="#F5720A" strokeWidth="2" strokeLinecap="round" />
-                  <path d="M14 24H18" stroke="#F5720A" strokeWidth="2" strokeLinecap="round" />
-                  <path d="M30 24H34" stroke="#F5720A" strokeWidth="2" strokeLinecap="round" />
-                  <path d="M17 17L19.8 19.8" stroke="#F5720A" strokeWidth="2" strokeLinecap="round" />
-                  <path d="M28.2 28.2L31 31" stroke="#F5720A" strokeWidth="2" strokeLinecap="round" />
-                  <path d="M17 31L19.8 28.2" stroke="#F5720A" strokeWidth="2" strokeLinecap="round" />
-                  <path d="M28.2 19.8L31 17" stroke="#F5720A" strokeWidth="2" strokeLinecap="round" />
-                </svg>
+                <div style={{
+                  backgroundColor: '#000000',
+                  borderRadius: '16px',
+                  width: '72px',
+                  height: '72px',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  overflow: 'hidden'
+                }}>
+                  <Image
+                    src="/duracool.png"
+                    alt="DuraCool"
+                    width={72}
+                    height={72}
+                    style={{ objectFit: 'contain', transform: 'scale(1.3)' }}
+                  />
+                </div>
               </div>
               <h3>DuraCool</h3>
               <p className={styles["durapoint__card-label"]}>Window Film & Sun Protection</p>

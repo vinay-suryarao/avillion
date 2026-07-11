@@ -119,6 +119,7 @@
   top: 50%;
   left: 50%;
   border-radius: 50%;
+  pointer-events: none;
   /* The pill sits at the edge of this invisible rotating circle */
 }
 
@@ -172,6 +173,7 @@
   color: var(--color-black);
   white-space: nowrap;
   z-index: 10;
+  pointer-events: auto;
   transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
 
