@@ -86,13 +86,12 @@
   gap: var(--space-3xl);
   align-items: center;
   width: 100%;
-  max-width: var(--container-width);
+  max-width: var(--container-max);
   margin: 0 auto;
   padding: 0 var(--space-lg);
   padding-bottom: var(--space-2xl);
   position: relative;
   z-index: 1;
-  pointer-events: none; /* Let clicks pass through grid to canvas */
 }
 
 .hero__text {
@@ -101,7 +100,6 @@
   justify-content: center;
   align-items: flex-start;
   gap: var(--space-lg);
-  pointer-events: auto; /* Re-enable clicks for text and buttons */
 }
 
 .hero__badge {
@@ -147,6 +145,11 @@
   line-height: 1.7;
   max-width: 480px;
 }
+.hero__typewriter {
+  min-height: 1.5rem;
+  margin-top: -0.5rem;
+  margin-bottom: 0.5rem;
+}
 
 .hero__actions {
   display: flex;
@@ -155,27 +158,23 @@
   flex-wrap: wrap;
 }
 
-/* ===== HERO VISUAL (Animated Shield) ===== */
+/* ===== HERO VISUAL (Orbital Animation) ===== */
 .hero__visual {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 60%; /* Take up right side of screen */
-  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
-  pointer-events: none; /* Let clicks pass through to text */
-  z-index: 0;
+  position: relative;
 }
 
 .hero__visual-container {
   position: relative;
   width: 100%;
-  height: 100%;
-  max-width: none;
-  aspect-ratio: auto;
-  pointer-events: auto; /* Enable interaction only for canvas */
+  max-width: 520px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
 }
 
 
@@ -329,16 +328,6 @@
     align-items: center;
   }
 
-  .hero__visual {
-    width: 100%;
-    position: relative;
-    height: 400px;
-  }
-
-  .hero__visual-container {
-    height: 100%;
-  }
-
   .hero__actions {
     justify-content: center;
   }
@@ -367,15 +356,6 @@
 
   .hero__actions {
     justify-content: center;
-  }
-
-  .hero__visual {
-    height: 260px; /* Forces camera to scale down the car to fit horizontally */
-    transform: translateY(2rem); /* Shift the car a little below on mobile */
-  }
-
-  .hero__visual-container {
-    max-width: 100%; /* Allow it to span full width instead of 340px */
   }
 
   .hero__scroll {

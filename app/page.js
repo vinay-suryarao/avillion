@@ -1,6 +1,7 @@
 import Link from "next/link";
 import styles from "./page.module.css";
 import HeroCanvas from "./components/HeroCanvas/HeroCanvas";
+import Typewriter from "./components/Typewriter/Typewriter";
 
 export default function HomePage() {
   return (
@@ -15,13 +16,24 @@ export default function HomePage() {
             </div>
 
             <h1 className="animate-fade-in-up delay-1">
-              Avilian Nexgen{" "}
-              <span className={styles.hero__highlight}>Pvt Ltd</span>
+              Avillion Nexgen{" "}
+              <span className={styles.hero__highlight}>Pvt. Ltd.</span>
             </h1>
 
             <p className={`${styles.hero__subtitle} animate-fade-in-up delay-2`}>
               Building trusted brands in automotive care and protection.
+              The corporate home of DuraPoint, DuraShield, and DuraCool.
             </p>
+
+            <div className={`${styles.hero__typewriter} animate-fade-in-up delay-2`}>
+              <Typewriter
+                phrases={[
+                  "Pioneering Automotive Protection.",
+                  "Setting the Standard in Auto Care.",
+                  "Driven by Innovation and Quality."
+                ]}
+              />
+            </div>
 
             <div className={`${styles.hero__actions} animate-fade-in-up delay-3`}>
               <a href="#durapoint" className="btn btn-primary">
@@ -41,10 +53,6 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Scroll indicator */}
-        <div className={styles.hero__scroll} aria-hidden="true">
-          <div className={styles["hero__scroll-line"]}></div>
-        </div>
       </section>
 
       {/* ===== DURAPOINT SECTION ===== */}
@@ -57,8 +65,8 @@ export default function HomePage() {
             </h2>
             <hr className="accent-line" />
             <p className={styles.durapoint__intro}>
-              DuraPoint is Avilian Nexgen&apos;s dedicated automotive division, delivering world-class 
-              vehicle protection through two specialist brands. Each brand focuses on what it does best, 
+              DuraPoint is Avillion Nexgen&apos;s dedicated automotive division, delivering world-class
+              vehicle protection through two specialist brands. Each brand focuses on what it does best,
               so your car gets uncompromising quality from true specialists.
             </p>
           </div>
@@ -132,7 +140,7 @@ export default function HomePage() {
           <div className={`${styles.trust__content} animate-fade-in-up`}>
             <h2>One Group. Specialist Brands. Complete Protection.</h2>
             <p>
-              Every brand under Avilian Nexgen exists for one reason — to give your vehicle the
+              Every brand under Avillion Nexgen exists for one reason — to give your vehicle the
               best protection available. No compromises, no shortcuts. Just focused expertise
               backed by a company you can trust.
             </p>

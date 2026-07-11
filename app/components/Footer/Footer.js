@@ -13,21 +13,19 @@ export default function Footer() {
             <Link href="/" className={styles.footer__logo}>
               <img
                 src="/favicon.svg"
-                alt="Avilian Nexgen"
+                alt="Avillion Nexgen"
                 width={32}
                 height={32}
                 className={styles["footer__logo-icon"]}
               />
               <span className={styles["footer__logo-text"]}>
-                Avilian <span className={styles["footer__logo-accent"]}>Nexgen</span>
+                Avillion <span className={styles["footer__logo-accent"]}>Nexgen Pvt. Ltd.</span>
               </span>
             </Link>
             <p className={styles.footer__description}>
-              Building trusted brands in automotive care and protection. Avilian Nexgen Pvt Ltd is the parent company behind DuraPoint, DuraShield, and DuraCool.
+              Building trusted brands in automotive care and protection. Avillion Nexgen Pvt. Ltd. is the parent company behind DuraPoint, DuraShield, and DuraCool.
             </p>
-            <p className={styles.footer__tagline}>
-              Part of the DuraPoint Group
-            </p>
+
           </div>
 
           {/* Quick Links */}
@@ -76,8 +74,8 @@ export default function Footer() {
             <h4>Contact</h4>
             <ul>
               <li>
-                <a href="mailto:info@aviliannexgen.com">
-                  info@aviliannexgen.com
+                <a href="mailto:info@Avillionnexgen.com">
+                  info@Avillionnexgen.com
                 </a>
               </li>
               <li>
@@ -97,10 +95,7 @@ export default function Footer() {
         <div className={styles.footer__bottom}>
           <div className={styles.footer__copyrightInfo}>
             <p className={styles.footer__copyright}>
-              &copy; {currentYear} Avilian Nexgen Pvt Ltd. All rights reserved.
-            </p>
-            <p className={styles.footer__attribution} style={{ fontSize: '0.75rem', opacity: 0.7, marginTop: '0.25rem' }}>
-              3D car model by Ignition Labs, licensed under CC-BY 3.0, via Poly Pizza.
+              &copy; {currentYear} Avillion Nexgen Pvt. Ltd. All rights reserved.
             </p>
           </div>
 

@@ -18,16 +18,16 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "Avilian Nexgen Pvt Ltd — Home",
+  title: "Avillion Nexgen Pvt. Ltd. — Home",
   description:
-    "Avilian Nexgen Pvt Ltd — the parent company behind DuraPoint, DuraShield (PPF), and DuraCool (window film & sun protection). Trusted brands in automotive care and protection.",
+    "Avillion Nexgen Pvt. Ltd. — the parent company behind DuraPoint, DuraShield (PPF), and DuraCool (window film & sun protection). Trusted brands in automotive care and protection.",
   keywords:
-    "Avilian Nexgen, DuraPoint, DuraShield, DuraCool, automotive protection, PPF, window film, sun protection",
+    "Avillion Nexgen, DuraPoint, DuraShield, DuraCool, automotive protection, PPF, window film, sun protection",
   manifest: "/site.webmanifest",
   openGraph: {
-    title: "Avilian Nexgen Pvt Ltd",
+    title: "Avillion Nexgen Pvt. Ltd.",
     description:
-      "The corporate face of Avilian Nexgen — showcasing DuraPoint, DuraShield, and DuraCool.",
+      "The corporate face of Avillion Nexgen — showcasing DuraPoint, DuraShield, and DuraCool.",
     type: "website",
     locale: "en_IN",
   },

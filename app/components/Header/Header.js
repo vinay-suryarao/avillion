@@ -47,16 +47,16 @@ export default function Header() {
     >
       <div className={`container ${styles.header__inner}`}>
         {/* Logo */}
-        <Link href="/" className={styles.header__logo} aria-label="Avilian Nexgen — Home">
+        <Link href="/" className={styles.header__logo} aria-label="Avillion Nexgen — Home">
           <img
             src="/favicon.svg"
-            alt="Avilian Nexgen"
+            alt="Avillion Nexgen"
             className={styles["header__logo-icon"]}
             width={36}
             height={36}
           />
           <span className={styles["header__logo-text"]}>
-            Avilian <span className={styles["header__logo-accent"]}>Nexgen</span>
+            Avillion <span className={styles["header__logo-accent"]}>Nexgen Pvt. Ltd.</span>
           </span>
         </Link>
 

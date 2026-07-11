@@ -1,16 +1,16 @@
 import styles from "./about.module.css";
 
 export const metadata = {
-  title: "About | Avilian Nexgen",
+  title: "About | Avillion Nexgen",
   description:
-    "Learn about Avilian Nexgen Pvt Ltd — our vision, mission, and the team behind DuraPoint, DuraShield, and DuraCool.",
+    "Learn about Avillion Nexgen Pvt. Ltd. — our vision, mission, and the team behind DuraPoint, DuraShield, and DuraCool.",
 };
 
 const teamMembers = [
   {
     name: "Vinay Surya Rao",
     role: "Founder & CEO",
-    bio: "Visionary leader driving Avilian Nexgen's mission to set new standards in automotive care and protection across India.",
+    bio: "Visionary leader driving Avillion Nexgen's mission to set new standards in automotive care and protection across India.",
     initials: "VS",
   },
   {
@@ -41,7 +41,7 @@ export default function AboutPage() {
         <div className="container">
           <span className="label-text animate-fade-in-up">About Us</span>
           <h1 className="animate-fade-in-up delay-1">
-            About Avilian Nexgen
+            About Avillion Nexgen
           </h1>
           <p className="animate-fade-in-up delay-2">
             The people, purpose, and principles behind India&apos;s growing automotive protection group.
@@ -60,7 +60,7 @@ export default function AboutPage() {
               <p>
                 We envision a future where every vehicle owner has access to world-class
                 protection solutions — delivered with precision, transparency, and genuine care.
-                Avilian Nexgen is building a family of brands that collectively redefine what
+                Avillion Nexgen is building a family of brands that collectively redefine what
                 it means to protect and maintain your vehicle.
               </p>
             </div>
@@ -97,7 +97,7 @@ export default function AboutPage() {
               <p>
                 Rather than being a jack of all trades, we build focused brands — DuraShield
                 for PPF, DuraCool for window films — each staffed by true specialists.
-                Our mission is to ensure that when you choose any Avilian Nexgen brand,
+                Our mission is to ensure that when you choose any Avillion Nexgen brand,
                 you&apos;re getting the best available expertise, materials, and craftsmanship
                 in that category. No shortcuts, no compromises.
               </p>
@@ -111,7 +111,7 @@ export default function AboutPage() {
         <div className="container">
           <div className={`${styles.team__header} animate-fade-in-up`}>
             <span className="label-text">Our Team</span>
-            <h2>The People Behind Avilian Nexgen</h2>
+            <h2>The People Behind Avillion Nexgen</h2>
             <hr className="accent-line" />
             <p>
               A dedicated team of professionals passionate about automotive excellence.

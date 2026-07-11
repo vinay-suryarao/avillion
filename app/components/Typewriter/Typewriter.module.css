@@ -1,0 +1,18 @@
+.typewriter {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.cursor {
+  display: inline-block;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  animation: blink 1s step-start infinite;
+  margin-left: 2px;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}

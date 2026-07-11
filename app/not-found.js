@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Page Not Found | Avilian Nexgen",
+  title: "Page Not Found | Avillion Nexgen",
 };
 
 export default function NotFound() {

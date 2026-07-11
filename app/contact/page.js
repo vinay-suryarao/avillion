@@ -1,9 +1,9 @@
 import styles from "./contact.module.css";
 
 export const metadata = {
-  title: "Contact | Avilian Nexgen",
+  title: "Contact | Avillion Nexgen",
   description:
-    "Get in touch with Avilian Nexgen Pvt Ltd. Reach us via WhatsApp, email, or visit one of our three workshops.",
+    "Get in touch with Avillion Nexgen Pvt. Ltd.. Reach us via WhatsApp, email, or visit one of our three workshops.",
 };
 
 const workshops = [
